@@ -39,8 +39,9 @@
                         <li class="nav-item"><a class="nav-link" href="./?p=about">About</a></li>
                     </ul>
                     <div class="d-flex align-items-center">
-                      <?php if(!isset($_SESSION['userdata']['id'])): ?>
+                      <?php if(!isset($_SESSION['userdata']['email'])): ?>
                         <button class="btn btn-outline-dark ml-2" id="login-btn" type="button">Login</button>
+                        <a href="<?php echo base_url ?>admin/" class="btn btn-outline-secondary ml-2"><?php echo isset($_SESSION['userdata']['username']) ? 'Admin Panel' : 'Admin' ?></a>
                         <?php else: ?>
                         <a class="text-dark mr-2 nav-link" href="./?p=cart">
                             <i class="bi-cart-fill me-1"></i>
@@ -58,6 +59,7 @@
                         </a>
                         
                             <a href="./?p=my_account" class="text-dark  nav-link"><b> Hi, <?php echo $_settings->userdata('firstname')?>!</b></a>
+                            <a href="<?php echo base_url ?>admin/" class="btn btn-outline-secondary btn-sm ml-2">Admin</a>
                             <a href="logout.php" class="text-dark  nav-link"><i class="fa fa-sign-out-alt"></i></a>
                         <?php endif; ?>
                     </div>

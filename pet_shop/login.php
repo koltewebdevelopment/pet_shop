@@ -27,6 +27,9 @@
                     <a href="javascript:void()" id="create_account">Create Account</a>
                     <button class="btn btn-primary btn-flat">Login</button>
                 </div>
+                <div class="mt-3 pt-2 border-top text-center">
+                    <a href="<?php echo base_url ?>admin/login.php" class="text-muted"><i class="fas fa-user-shield mr-1"></i> Admin Login</a>
+                </div>
             </form>
         </div>
     </div>
