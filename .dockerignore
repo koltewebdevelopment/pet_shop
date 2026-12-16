@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+!.env.example
+*.original
+*.log
+cloudflare-worker/node_modules
+cloudflare-worker/.wrangler
+cloudflare-worker/.dev.vars
